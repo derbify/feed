@@ -1,0 +1,13 @@
+{
+  "dataMode": "demo",
+  "serverTimeUtc": "2026-12-07T20:24:46Z",
+  "items": [],
+  "pagination": {
+    "total": 0,
+    "page": 1,
+    "limit": 20,
+    "totalPages": 1,
+    "hasNext": false,
+    "hasPrev": false
+  }
+}

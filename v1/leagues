@@ -1,0 +1,1762 @@
+{
+  "items": [
+    {
+      "id": "league-ucl",
+      "name": "UEFA Champions League",
+      "shortName": "UCL",
+      "country": "Europe",
+      "logoUrl": "file:///android_asset/logos/league-ucl.png",
+      "isFeatured": true,
+      "sortOrder": 1,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-ucl-26",
+          "leagueId": "league-ucl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-epl",
+      "name": "English Premier League",
+      "shortName": "EPL",
+      "country": "England",
+      "logoUrl": "file:///android_asset/logos/league-epl.png",
+      "isFeatured": true,
+      "sortOrder": 2,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-epl-26",
+          "leagueId": "league-epl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-laliga",
+      "name": "La Liga",
+      "shortName": "La Liga",
+      "country": "Spain",
+      "logoUrl": "file:///android_asset/logos/league-laliga.png",
+      "isFeatured": true,
+      "sortOrder": 3,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-laliga-26",
+          "leagueId": "league-laliga",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-seriea",
+      "name": "Serie A",
+      "shortName": "Serie A",
+      "country": "Italy",
+      "logoUrl": "file:///android_asset/logos/league-seriea.png",
+      "isFeatured": true,
+      "sortOrder": 4,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-seriea-26",
+          "leagueId": "league-seriea",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-bundesliga",
+      "name": "Bundesliga",
+      "shortName": "Bundesliga",
+      "country": "Germany",
+      "logoUrl": "file:///android_asset/logos/league-bundesliga.png",
+      "isFeatured": true,
+      "sortOrder": 5,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-bundesliga-26",
+          "leagueId": "league-bundesliga",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-uel",
+      "name": "UEFA Europa League",
+      "shortName": "UEL",
+      "country": "Europe",
+      "logoUrl": "file:///android_asset/logos/league-uel.png",
+      "isFeatured": true,
+      "sortOrder": 6,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-uel-26",
+          "leagueId": "league-uel",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-ligue1",
+      "name": "Ligue 1",
+      "shortName": "Ligue 1",
+      "country": "France",
+      "logoUrl": "file:///android_asset/logos/league-ligue1.png",
+      "isFeatured": true,
+      "sortOrder": 7,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-ligue1-26",
+          "leagueId": "league-ligue1",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-spl",
+      "name": "Saudi Pro League",
+      "shortName": "SPL",
+      "country": "Saudi Arabia",
+      "logoUrl": "file:///android_asset/logos/league-spl.png",
+      "isFeatured": true,
+      "sortOrder": 8,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-spl-26",
+          "leagueId": "league-spl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-mls",
+      "name": "Major League Soccer",
+      "shortName": "MLS",
+      "country": "USA & Canada",
+      "logoUrl": "file:///android_asset/logos/league-mls.png",
+      "isFeatured": true,
+      "sortOrder": 9,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-mls-26",
+          "leagueId": "league-mls",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-brasileirao",
+      "name": "Brasileirão (Série A)",
+      "shortName": "Série A BR",
+      "country": "Brazil",
+      "logoUrl": "file:///android_asset/logos/league-brasileirao.png",
+      "isFeatured": false,
+      "sortOrder": 10,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-brasileirao-26",
+          "leagueId": "league-brasileirao",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-arg-lpf",
+      "name": "Liga Profesional de Fútbol",
+      "shortName": "LPF",
+      "country": "Argentina",
+      "logoUrl": "file:///android_asset/logos/league-arg-lpf.png",
+      "isFeatured": false,
+      "sortOrder": 11,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-arg-lpf-26",
+          "leagueId": "league-arg-lpf",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-uecl",
+      "name": "UEFA Conference League",
+      "shortName": "UECL",
+      "country": "Europe",
+      "logoUrl": "file:///android_asset/logos/league-uecl.png",
+      "isFeatured": false,
+      "sortOrder": 12,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-uecl-26",
+          "leagueId": "league-uecl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-primeira",
+      "name": "Primeira Liga",
+      "shortName": "Primeira Liga",
+      "country": "Portugal",
+      "logoUrl": "file:///android_asset/logos/league-primeira.png",
+      "isFeatured": false,
+      "sortOrder": 13,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-primeira-26",
+          "leagueId": "league-primeira",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-superlig",
+      "name": "Süper Lig",
+      "shortName": "Süper Lig",
+      "country": "Turkey",
+      "logoUrl": "file:///android_asset/logos/league-superlig.png",
+      "isFeatured": false,
+      "sortOrder": 14,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-superlig-26",
+          "leagueId": "league-superlig",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-acl-elite",
+      "name": "AFC Champions League Elite",
+      "shortName": "ACL Elite",
+      "country": "Asia",
+      "logoUrl": "file:///android_asset/logos/league-acl-elite.png",
+      "isFeatured": false,
+      "sortOrder": 15,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-acl-elite-26",
+          "leagueId": "league-acl-elite",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-caf-cl",
+      "name": "CAF Champions League",
+      "shortName": "CAF CL",
+      "country": "Africa",
+      "logoUrl": "file:///android_asset/logos/league-caf-cl.png",
+      "isFeatured": false,
+      "sortOrder": 16,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-caf-cl-26",
+          "leagueId": "league-caf-cl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-concacaf-cc",
+      "name": "CONCACAF Champions Cup",
+      "shortName": "CCC",
+      "country": "North & Central America",
+      "logoUrl": "file:///android_asset/logos/league-concacaf-cc.png",
+      "isFeatured": false,
+      "sortOrder": 17,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-concacaf-cc-26",
+          "leagueId": "league-concacaf-cc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-fifawc",
+      "name": "FIFA World Cup",
+      "shortName": "World Cup",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-fifawc.png",
+      "isFeatured": true,
+      "sortOrder": 18,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-fifawc-26",
+          "leagueId": "league-fifawc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-euro",
+      "name": "UEFA European Championship",
+      "shortName": "Euro",
+      "country": "Europe",
+      "logoUrl": "file:///android_asset/logos/league-euro.png",
+      "isFeatured": false,
+      "sortOrder": 19,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-euro-26",
+          "leagueId": "league-euro",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-copa-america",
+      "name": "Copa América",
+      "shortName": "Copa América",
+      "country": "South America",
+      "logoUrl": "file:///android_asset/logos/league-copa-america.png",
+      "isFeatured": false,
+      "sortOrder": 20,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-copa-america-26",
+          "leagueId": "league-copa-america",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-club-wc",
+      "name": "FIFA Club World Cup",
+      "shortName": "Club WC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-club-wc.png",
+      "isFeatured": false,
+      "sortOrder": 21,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-club-wc-26",
+          "leagueId": "league-club-wc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-unations",
+      "name": "UEFA Nations League",
+      "shortName": "UNL",
+      "country": "Europe",
+      "logoUrl": "file:///android_asset/logos/league-unations.png",
+      "isFeatured": false,
+      "sortOrder": 22,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-unations-26",
+          "leagueId": "league-unations",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-afcon",
+      "name": "Africa Cup of Nations",
+      "shortName": "AFCON",
+      "country": "Africa",
+      "logoUrl": "file:///android_asset/logos/league-afcon.png",
+      "isFeatured": false,
+      "sortOrder": 23,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-afcon-26",
+          "leagueId": "league-afcon",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-asian-cup",
+      "name": "AFC Asian Cup",
+      "shortName": "Asian Cup",
+      "country": "Asia",
+      "logoUrl": "file:///android_asset/logos/league-asian-cup.png",
+      "isFeatured": false,
+      "sortOrder": 24,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-asian-cup-26",
+          "leagueId": "league-asian-cup",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-finalissima",
+      "name": "CONMEBOL–UEFA Cup of Champions",
+      "shortName": "Finalissima",
+      "country": "Europe & South America",
+      "logoUrl": "file:///android_asset/logos/league-finalissima.png",
+      "isFeatured": false,
+      "sortOrder": 25,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-finalissima-26",
+          "leagueId": "league-finalissima",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-gold-cup",
+      "name": "CONCACAF Gold Cup",
+      "shortName": "Gold Cup",
+      "country": "North & Central America",
+      "logoUrl": "file:///android_asset/logos/league-gold-cup.png",
+      "isFeatured": false,
+      "sortOrder": 26,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-gold-cup-26",
+          "leagueId": "league-gold-cup",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-cnations",
+      "name": "CONCACAF Nations League",
+      "shortName": "CNL",
+      "country": "North & Central America",
+      "logoUrl": "file:///android_asset/logos/league-cnations.png",
+      "isFeatured": false,
+      "sortOrder": 27,
+      "sport": {
+        "id": "sport-football",
+        "slug": "football",
+        "name": "Football",
+        "iconName": "football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-cnations-26",
+          "leagueId": "league-cnations",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-ipl",
+      "name": "Indian Premier League",
+      "shortName": "IPL",
+      "country": "India",
+      "logoUrl": "file:///android_asset/logos/league-ipl.png",
+      "isFeatured": true,
+      "sortOrder": 28,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-ipl-26",
+          "leagueId": "league-ipl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-bbl",
+      "name": "Big Bash League",
+      "shortName": "BBL",
+      "country": "Australia",
+      "logoUrl": "file:///android_asset/logos/league-bbl.png",
+      "isFeatured": true,
+      "sortOrder": 29,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-bbl-26",
+          "leagueId": "league-bbl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-psl",
+      "name": "Pakistan Super League",
+      "shortName": "PSL",
+      "country": "Pakistan",
+      "logoUrl": "file:///android_asset/logos/league-psl.png",
+      "isFeatured": true,
+      "sortOrder": 30,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-psl-26",
+          "leagueId": "league-psl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-bpl",
+      "name": "Bangladesh Premier League",
+      "shortName": "BPL",
+      "country": "Bangladesh",
+      "logoUrl": "file:///android_asset/logos/league-bpl.png",
+      "isFeatured": true,
+      "sortOrder": 31,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-bpl-26",
+          "leagueId": "league-bpl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-sa20",
+      "name": "SA20",
+      "shortName": "SA20",
+      "country": "South Africa",
+      "logoUrl": "file:///android_asset/logos/league-sa20.png",
+      "isFeatured": false,
+      "sortOrder": 32,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-sa20-26",
+          "leagueId": "league-sa20",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-hundred",
+      "name": "The Hundred",
+      "shortName": "The Hundred",
+      "country": "England",
+      "logoUrl": "file:///android_asset/logos/league-hundred.png",
+      "isFeatured": false,
+      "sortOrder": 33,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-hundred-26",
+          "leagueId": "league-hundred",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-cpl",
+      "name": "Caribbean Premier League",
+      "shortName": "CPL",
+      "country": "West Indies",
+      "logoUrl": "file:///android_asset/logos/league-cpl.png",
+      "isFeatured": false,
+      "sortOrder": 34,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-cpl-26",
+          "leagueId": "league-cpl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-ilt20",
+      "name": "International League T20",
+      "shortName": "ILT20",
+      "country": "UAE",
+      "logoUrl": "file:///android_asset/logos/league-ilt20.png",
+      "isFeatured": false,
+      "sortOrder": 35,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-ilt20-26",
+          "leagueId": "league-ilt20",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-mlc",
+      "name": "Major League Cricket",
+      "shortName": "MLC",
+      "country": "USA",
+      "logoUrl": "file:///android_asset/logos/league-mlc.png",
+      "isFeatured": false,
+      "sortOrder": 36,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-mlc-26",
+          "leagueId": "league-mlc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-lpl",
+      "name": "Lanka Premier League",
+      "shortName": "LPL",
+      "country": "Sri Lanka",
+      "logoUrl": "file:///android_asset/logos/league-lpl.png",
+      "isFeatured": false,
+      "sortOrder": 37,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-lpl-26",
+          "leagueId": "league-lpl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-asia-cup",
+      "name": "Asia Cup",
+      "shortName": "Asia Cup",
+      "country": "Asia",
+      "logoUrl": "file:///android_asset/logos/league-asia-cup.png",
+      "isFeatured": false,
+      "sortOrder": 38,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-asia-cup-26",
+          "leagueId": "league-asia-cup",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-wpl",
+      "name": "Women's Premier League",
+      "shortName": "WPL",
+      "country": "India",
+      "logoUrl": "file:///android_asset/logos/league-wpl.png",
+      "isFeatured": false,
+      "sortOrder": 39,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-wpl-26",
+          "leagueId": "league-wpl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-icc-ct",
+      "name": "ICC Champions Trophy",
+      "shortName": "Champions Trophy",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-icc-ct.png",
+      "isFeatured": false,
+      "sortOrder": 40,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-icc-ct-26",
+          "leagueId": "league-icc-ct",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-odi-wc",
+      "name": "ICC Men's Cricket World Cup (ODI)",
+      "shortName": "ODI WC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-odi-wc.png",
+      "isFeatured": true,
+      "sortOrder": 41,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-odi-wc-26",
+          "leagueId": "league-odi-wc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-t20wc",
+      "name": "ICC Men's T20 World Cup",
+      "shortName": "T20 WC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-t20wc.png",
+      "isFeatured": true,
+      "sortOrder": 42,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-t20wc-26",
+          "leagueId": "league-t20wc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-wtc",
+      "name": "ICC World Test Championship",
+      "shortName": "WTC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-wtc.png",
+      "isFeatured": false,
+      "sortOrder": 43,
+      "sport": {
+        "id": "sport-cricket",
+        "slug": "cricket",
+        "name": "Cricket",
+        "iconName": "cricket"
+      },
+      "seasons": [
+        {
+          "id": "season-league-wtc-26",
+          "leagueId": "league-wtc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-nba",
+      "name": "National Basketball Association (NBA)",
+      "shortName": "NBA",
+      "country": "USA & Canada",
+      "logoUrl": "file:///android_asset/logos/league-nba.png",
+      "isFeatured": true,
+      "sortOrder": 44,
+      "sport": {
+        "id": "sport-basketball",
+        "slug": "basketball",
+        "name": "Basketball",
+        "iconName": "basketball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-nba-26",
+          "leagueId": "league-nba",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-nfl",
+      "name": "National Football League (NFL)",
+      "shortName": "NFL",
+      "country": "USA",
+      "logoUrl": "file:///android_asset/logos/league-nfl.png",
+      "isFeatured": true,
+      "sortOrder": 45,
+      "sport": {
+        "id": "sport-american-football",
+        "slug": "american-football",
+        "name": "American Football",
+        "iconName": "american-football"
+      },
+      "seasons": [
+        {
+          "id": "season-league-nfl-26",
+          "leagueId": "league-nfl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-f1",
+      "name": "Formula 1 (F1)",
+      "shortName": "F1",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-f1.png",
+      "isFeatured": true,
+      "sortOrder": 46,
+      "sport": {
+        "id": "sport-motorsport",
+        "slug": "motorsport",
+        "name": "Motorsport",
+        "iconName": "motorsport"
+      },
+      "seasons": [
+        {
+          "id": "season-league-f1-26",
+          "leagueId": "league-f1",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-ufc",
+      "name": "Ultimate Fighting Championship (UFC)",
+      "shortName": "UFC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-ufc.png",
+      "isFeatured": true,
+      "sortOrder": 47,
+      "sport": {
+        "id": "sport-mma",
+        "slug": "mma",
+        "name": "MMA",
+        "iconName": "mma"
+      },
+      "seasons": [
+        {
+          "id": "season-league-ufc-26",
+          "leagueId": "league-ufc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-mlb",
+      "name": "Major League Baseball (MLB)",
+      "shortName": "MLB",
+      "country": "USA & Canada",
+      "logoUrl": "file:///android_asset/logos/league-mlb.png",
+      "isFeatured": true,
+      "sortOrder": 48,
+      "sport": {
+        "id": "sport-baseball",
+        "slug": "baseball",
+        "name": "Baseball",
+        "iconName": "baseball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-mlb-26",
+          "leagueId": "league-mlb",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-atp",
+      "name": "ATP Tour",
+      "shortName": "ATP",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-atp.png",
+      "isFeatured": true,
+      "sortOrder": 49,
+      "sport": {
+        "id": "sport-tennis",
+        "slug": "tennis",
+        "name": "Tennis",
+        "iconName": "tennis"
+      },
+      "seasons": [
+        {
+          "id": "season-league-atp-26",
+          "leagueId": "league-atp",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-wta",
+      "name": "WTA Tour",
+      "shortName": "WTA",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-wta.png",
+      "isFeatured": false,
+      "sortOrder": 50,
+      "sport": {
+        "id": "sport-tennis",
+        "slug": "tennis",
+        "name": "Tennis",
+        "iconName": "tennis"
+      },
+      "seasons": [
+        {
+          "id": "season-league-wta-26",
+          "leagueId": "league-wta",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-nhl",
+      "name": "National Hockey League (NHL)",
+      "shortName": "NHL",
+      "country": "USA & Canada",
+      "logoUrl": "file:///android_asset/logos/league-nhl.png",
+      "isFeatured": true,
+      "sortOrder": 51,
+      "sport": {
+        "id": "sport-ice-hockey",
+        "slug": "ice-hockey",
+        "name": "Ice Hockey",
+        "iconName": "ice-hockey"
+      },
+      "seasons": [
+        {
+          "id": "season-league-nhl-26",
+          "leagueId": "league-nhl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-motogp",
+      "name": "MotoGP",
+      "shortName": "MotoGP",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-motogp.png",
+      "isFeatured": false,
+      "sortOrder": 52,
+      "sport": {
+        "id": "sport-motorsport",
+        "slug": "motorsport",
+        "name": "Motorsport",
+        "iconName": "motorsport"
+      },
+      "seasons": [
+        {
+          "id": "season-league-motogp-26",
+          "leagueId": "league-motogp",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-pga",
+      "name": "PGA Tour",
+      "shortName": "PGA Tour",
+      "country": "USA & Global",
+      "logoUrl": "file:///android_asset/logos/league-pga.png",
+      "isFeatured": false,
+      "sortOrder": 53,
+      "sport": {
+        "id": "sport-golf",
+        "slug": "golf",
+        "name": "Golf",
+        "iconName": "golf"
+      },
+      "seasons": [
+        {
+          "id": "season-league-pga-26",
+          "leagueId": "league-pga",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-wwe",
+      "name": "WWE",
+      "shortName": "WWE",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-wwe.png",
+      "isFeatured": false,
+      "sortOrder": 54,
+      "sport": {
+        "id": "sport-wrestling",
+        "slug": "wrestling",
+        "name": "Pro Wrestling",
+        "iconName": "wrestling"
+      },
+      "seasons": [
+        {
+          "id": "season-league-wwe-26",
+          "leagueId": "league-wwe",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-euroleague",
+      "name": "EuroLeague",
+      "shortName": "EuroLeague",
+      "country": "Europe",
+      "logoUrl": "file:///android_asset/logos/league-euroleague.png",
+      "isFeatured": false,
+      "sortOrder": 55,
+      "sport": {
+        "id": "sport-basketball",
+        "slug": "basketball",
+        "name": "Basketball",
+        "iconName": "basketball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-euroleague-26",
+          "leagueId": "league-euroleague",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-nascar",
+      "name": "NASCAR Cup Series",
+      "shortName": "NASCAR",
+      "country": "USA",
+      "logoUrl": "file:///android_asset/logos/league-nascar.png",
+      "isFeatured": false,
+      "sortOrder": 56,
+      "sport": {
+        "id": "sport-motorsport",
+        "slug": "motorsport",
+        "name": "Motorsport",
+        "iconName": "motorsport"
+      },
+      "seasons": [
+        {
+          "id": "season-league-nascar-26",
+          "leagueId": "league-nascar",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-afl",
+      "name": "Australian Football League (AFL)",
+      "shortName": "AFL",
+      "country": "Australia",
+      "logoUrl": "file:///android_asset/logos/league-afl.png",
+      "isFeatured": false,
+      "sortOrder": 57,
+      "sport": {
+        "id": "sport-afl",
+        "slug": "afl",
+        "name": "Aussie Rules",
+        "iconName": "afl"
+      },
+      "seasons": [
+        {
+          "id": "season-league-afl-26",
+          "leagueId": "league-afl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-nrl",
+      "name": "National Rugby League (NRL)",
+      "shortName": "NRL",
+      "country": "Australia & New Zealand",
+      "logoUrl": "file:///android_asset/logos/league-nrl.png",
+      "isFeatured": false,
+      "sortOrder": 58,
+      "sport": {
+        "id": "sport-rugby",
+        "slug": "rugby",
+        "name": "Rugby",
+        "iconName": "rugby"
+      },
+      "seasons": [
+        {
+          "id": "season-league-nrl-26",
+          "leagueId": "league-nrl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-npb",
+      "name": "Nippon Professional Baseball (NPB)",
+      "shortName": "NPB",
+      "country": "Japan",
+      "logoUrl": "file:///android_asset/logos/league-npb.png",
+      "isFeatured": false,
+      "sortOrder": 59,
+      "sport": {
+        "id": "sport-baseball",
+        "slug": "baseball",
+        "name": "Baseball",
+        "iconName": "baseball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-npb-26",
+          "leagueId": "league-npb",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-wnba",
+      "name": "Women's National Basketball Association (WNBA)",
+      "shortName": "WNBA",
+      "country": "USA",
+      "logoUrl": "file:///android_asset/logos/league-wnba.png",
+      "isFeatured": false,
+      "sortOrder": 60,
+      "sport": {
+        "id": "sport-basketball",
+        "slug": "basketball",
+        "name": "Basketball",
+        "iconName": "basketball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-wnba-26",
+          "leagueId": "league-wnba",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-top14",
+      "name": "Top 14",
+      "shortName": "Top 14",
+      "country": "France",
+      "logoUrl": "file:///android_asset/logos/league-top14.png",
+      "isFeatured": false,
+      "sortOrder": 61,
+      "sport": {
+        "id": "sport-rugby",
+        "slug": "rugby",
+        "name": "Rugby",
+        "iconName": "rugby"
+      },
+      "seasons": [
+        {
+          "id": "season-league-top14-26",
+          "leagueId": "league-top14",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-khl",
+      "name": "Kontinental Hockey League (KHL)",
+      "shortName": "KHL",
+      "country": "Russia & Eurasia",
+      "logoUrl": "file:///android_asset/logos/league-khl.png",
+      "isFeatured": false,
+      "sortOrder": 62,
+      "sport": {
+        "id": "sport-ice-hockey",
+        "slug": "ice-hockey",
+        "name": "Ice Hockey",
+        "iconName": "ice-hockey"
+      },
+      "seasons": [
+        {
+          "id": "season-league-khl-26",
+          "leagueId": "league-khl",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-kbo",
+      "name": "Korea Baseball Organization (KBO League)",
+      "shortName": "KBO",
+      "country": "South Korea",
+      "logoUrl": "file:///android_asset/logos/league-kbo.png",
+      "isFeatured": false,
+      "sortOrder": 63,
+      "sport": {
+        "id": "sport-baseball",
+        "slug": "baseball",
+        "name": "Baseball",
+        "iconName": "baseball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-kbo-26",
+          "leagueId": "league-kbo",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-bwf",
+      "name": "BWF World Tour",
+      "shortName": "BWF",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-bwf.png",
+      "isFeatured": false,
+      "sortOrder": 64,
+      "sport": {
+        "id": "sport-badminton",
+        "slug": "badminton",
+        "name": "Badminton",
+        "iconName": "badminton"
+      },
+      "seasons": [
+        {
+          "id": "season-league-bwf-26",
+          "leagueId": "league-bwf",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-olympics-summer",
+      "name": "Summer Olympic Games",
+      "shortName": "Olympics",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-olympics-summer.png",
+      "isFeatured": false,
+      "sortOrder": 65,
+      "sport": {
+        "id": "sport-multi-sport",
+        "slug": "multi-sport",
+        "name": "Multi-Sport",
+        "iconName": "multi-sport"
+      },
+      "seasons": [
+        {
+          "id": "season-league-olympics-summer-26",
+          "leagueId": "league-olympics-summer",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-olympics-winter",
+      "name": "Winter Olympic Games",
+      "shortName": "Winter Olympics",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-olympics-winter.png",
+      "isFeatured": false,
+      "sortOrder": 66,
+      "sport": {
+        "id": "sport-multi-sport",
+        "slug": "multi-sport",
+        "name": "Multi-Sport",
+        "iconName": "multi-sport"
+      },
+      "seasons": [
+        {
+          "id": "season-league-olympics-winter-26",
+          "leagueId": "league-olympics-winter",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-rwc",
+      "name": "Rugby World Cup",
+      "shortName": "RWC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-rwc.png",
+      "isFeatured": false,
+      "sortOrder": 67,
+      "sport": {
+        "id": "sport-rugby",
+        "slug": "rugby",
+        "name": "Rugby",
+        "iconName": "rugby"
+      },
+      "seasons": [
+        {
+          "id": "season-league-rwc-26",
+          "leagueId": "league-rwc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-fiba-wc",
+      "name": "FIBA Basketball World Cup",
+      "shortName": "FIBA WC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-fiba-wc.png",
+      "isFeatured": false,
+      "sortOrder": 68,
+      "sport": {
+        "id": "sport-basketball",
+        "slug": "basketball",
+        "name": "Basketball",
+        "iconName": "basketball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-fiba-wc-26",
+          "leagueId": "league-fiba-wc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-wbc",
+      "name": "World Baseball Classic (WBC)",
+      "shortName": "WBC",
+      "country": "Global",
+      "logoUrl": "file:///android_asset/logos/league-wbc.png",
+      "isFeatured": false,
+      "sortOrder": 69,
+      "sport": {
+        "id": "sport-baseball",
+        "slug": "baseball",
+        "name": "Baseball",
+        "iconName": "baseball"
+      },
+      "seasons": [
+        {
+          "id": "season-league-wbc-26",
+          "leagueId": "league-wbc",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "league-ryder-cup",
+      "name": "Ryder Cup",
+      "shortName": "Ryder Cup",
+      "country": "USA & Europe",
+      "logoUrl": "file:///android_asset/logos/league-ryder-cup.png",
+      "isFeatured": false,
+      "sortOrder": 70,
+      "sport": {
+        "id": "sport-golf",
+        "slug": "golf",
+        "name": "Golf",
+        "iconName": "golf"
+      },
+      "seasons": [
+        {
+          "id": "season-league-ryder-cup-26",
+          "leagueId": "league-ryder-cup",
+          "name": "2026 Season",
+          "yearLabel": "2026",
+          "isCurrent": true,
+          "status": "active"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "total": 70,
+    "page": 1,
+    "limit": 70,
+    "totalPages": 1,
+    "hasNext": false,
+    "hasPrev": false
+  }
+}

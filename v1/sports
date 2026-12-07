@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "id": "sport-football",
+      "slug": "football",
+      "name": "Football",
+      "iconName": "football"
+    },
+    {
+      "id": "sport-cricket",
+      "slug": "cricket",
+      "name": "Cricket",
+      "iconName": "cricket"
+    },
+    {
+      "id": "sport-basketball",
+      "slug": "basketball",
+      "name": "Basketball",
+      "iconName": "basketball"
+    },
+    {
+      "id": "sport-american-football",
+      "slug": "american-football",
+      "name": "American Football",
+      "iconName": "american-football"
+    },
+    {
+      "id": "sport-motorsport",
+      "slug": "motorsport",
+      "name": "Motorsport",
+      "iconName": "motorsport"
+    },
+    {
+      "id": "sport-mma",
+      "slug": "mma",
+      "name": "MMA",
+      "iconName": "mma"
+    },
+    {
+      "id": "sport-baseball",
+      "slug": "baseball",
+      "name": "Baseball",
+      "iconName": "baseball"
+    },
+    {
+      "id": "sport-tennis",
+      "slug": "tennis",
+      "name": "Tennis",
+      "iconName": "tennis"
+    },
+    {
+      "id": "sport-ice-hockey",
+      "slug": "ice-hockey",
+      "name": "Ice Hockey",
+      "iconName": "ice-hockey"
+    },
+    {
+      "id": "sport-golf",
+      "slug": "golf",
+      "name": "Golf",
+      "iconName": "golf"
+    },
+    {
+      "id": "sport-wrestling",
+      "slug": "wrestling",
+      "name": "Pro Wrestling",
+      "iconName": "wrestling"
+    },
+    {
+      "id": "sport-rugby",
+      "slug": "rugby",
+      "name": "Rugby",
+      "iconName": "rugby"
+    },
+    {
+      "id": "sport-afl",
+      "slug": "afl",
+      "name": "Aussie Rules",
+      "iconName": "afl"
+    },
+    {
+      "id": "sport-badminton",
+      "slug": "badminton",
+      "name": "Badminton",
+      "iconName": "badminton"
+    },
+    {
+      "id": "sport-multi-sport",
+      "slug": "multi-sport",
+      "name": "Multi-Sport",
+      "iconName": "multi-sport"
+    }
+  ]
+}

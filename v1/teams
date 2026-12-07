@@ -1,0 +1,282 @@
+{
+  "items": [
+    {
+      "id": "team-ars",
+      "sportId": "sport-football",
+      "leagueId": "league-epl",
+      "name": "Arsenal",
+      "shortName": "ARS",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+    },
+    {
+      "id": "team-liv",
+      "sportId": "sport-football",
+      "leagueId": "league-epl",
+      "name": "Liverpool",
+      "shortName": "LIV",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+    },
+    {
+      "id": "team-mci",
+      "sportId": "sport-football",
+      "leagueId": "league-epl",
+      "name": "Manchester City",
+      "shortName": "MCI",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+    },
+    {
+      "id": "team-mun",
+      "sportId": "sport-football",
+      "leagueId": "league-epl",
+      "name": "Manchester United",
+      "shortName": "MUN",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+    },
+    {
+      "id": "team-che",
+      "sportId": "sport-football",
+      "leagueId": "league-epl",
+      "name": "Chelsea",
+      "shortName": "CHE",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+    },
+    {
+      "id": "team-tot",
+      "sportId": "sport-football",
+      "leagueId": "league-epl",
+      "name": "Tottenham Hotspur",
+      "shortName": "TOT",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+    },
+    {
+      "id": "team-rma",
+      "sportId": "sport-football",
+      "leagueId": "league-laliga",
+      "name": "Real Madrid",
+      "shortName": "RMA",
+      "country": "Spain",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+    },
+    {
+      "id": "team-bar",
+      "sportId": "sport-football",
+      "leagueId": "league-laliga",
+      "name": "Barcelona",
+      "shortName": "BAR",
+      "country": "Spain",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+    },
+    {
+      "id": "team-atm",
+      "sportId": "sport-football",
+      "leagueId": "league-laliga",
+      "name": "Atlético Madrid",
+      "shortName": "ATM",
+      "country": "Spain",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+    },
+    {
+      "id": "team-bay",
+      "sportId": "sport-football",
+      "leagueId": "league-bundesliga",
+      "name": "Bayern Munich",
+      "shortName": "MUN",
+      "country": "Germany",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+    },
+    {
+      "id": "team-bvb",
+      "sportId": "sport-football",
+      "leagueId": "league-bundesliga",
+      "name": "Borussia Dortmund",
+      "shortName": "DOR",
+      "country": "Germany",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
+    },
+    {
+      "id": "team-int",
+      "sportId": "sport-football",
+      "leagueId": "league-seriea",
+      "name": "Inter Milan",
+      "shortName": "INT",
+      "country": "Italy",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+    },
+    {
+      "id": "team-acm",
+      "sportId": "sport-football",
+      "leagueId": "league-seriea",
+      "name": "AC Milan",
+      "shortName": "MIL",
+      "country": "Italy",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+    },
+    {
+      "id": "team-juv",
+      "sportId": "sport-football",
+      "leagueId": "league-seriea",
+      "name": "Juventus",
+      "shortName": "JUV",
+      "country": "Italy",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+    },
+    {
+      "id": "team-psg",
+      "sportId": "sport-football",
+      "leagueId": "league-ligue1",
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "country": "France",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+    },
+    {
+      "id": "team-ban-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "country": "Bangladesh",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/25.png"
+    },
+    {
+      "id": "team-ind-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "India",
+      "shortName": "IND",
+      "country": "India",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png"
+    },
+    {
+      "id": "team-aus-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "Australia",
+      "shortName": "AUS",
+      "country": "Australia",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png"
+    },
+    {
+      "id": "team-pak-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "country": "Pakistan",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/7.png"
+    },
+    {
+      "id": "team-eng-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "England",
+      "shortName": "ENG",
+      "country": "England",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/1.png"
+    },
+    {
+      "id": "team-sa-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "South Africa",
+      "shortName": "SA",
+      "country": "South Africa",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/3.png"
+    },
+    {
+      "id": "team-nz-cr",
+      "sportId": "sport-cricket",
+      "leagueId": "league-t20wc",
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "country": "New Zealand",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png"
+    },
+    {
+      "id": "team-mi",
+      "sportId": "sport-cricket",
+      "leagueId": "league-ipl",
+      "name": "Mumbai Indians",
+      "shortName": "MI",
+      "country": "India",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/335978.png"
+    },
+    {
+      "id": "team-csk",
+      "sportId": "sport-cricket",
+      "leagueId": "league-ipl",
+      "name": "Chennai Super Kings",
+      "shortName": "CSK",
+      "country": "India",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/335974.png"
+    },
+    {
+      "id": "team-rcb",
+      "sportId": "sport-cricket",
+      "leagueId": "league-ipl",
+      "name": "Royal Challengers Bengaluru",
+      "shortName": "RCB",
+      "country": "India",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/335970.png"
+    },
+    {
+      "id": "team-fba",
+      "sportId": "sport-cricket",
+      "leagueId": "league-bpl",
+      "name": "Fortune Barishal",
+      "shortName": "FBA",
+      "country": "Bangladesh",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/1344432.png"
+    },
+    {
+      "id": "team-rar",
+      "sportId": "sport-cricket",
+      "leagueId": "league-bpl",
+      "name": "Rangpur Riders",
+      "shortName": "RAR",
+      "country": "Bangladesh",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/cricket/500/599860.png"
+    },
+    {
+      "id": "team-lal",
+      "sportId": "sport-basketball",
+      "leagueId": "league-nba",
+      "name": "Los Angeles Lakers",
+      "shortName": "LAL",
+      "country": "USA & Canada",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+    },
+    {
+      "id": "team-gsw",
+      "sportId": "sport-basketball",
+      "leagueId": "league-nba",
+      "name": "Golden State Warriors",
+      "shortName": "GSW",
+      "country": "USA & Canada",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
+    },
+    {
+      "id": "team-bos",
+      "sportId": "sport-basketball",
+      "leagueId": "league-nba",
+      "name": "Boston Celtics",
+      "shortName": "BOS",
+      "country": "USA & Canada",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+    }
+  ],
+  "pagination": {
+    "total": 30,
+    "page": 1,
+    "limit": 30,
+    "totalPages": 1,
+    "hasNext": false,
+    "hasPrev": false
+  }
+}

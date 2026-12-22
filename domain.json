@@ -5,9 +5,9 @@
     "https://krixpq1.top"
   ],
   "instant_api_url": "https://sports-live-api.derbifyofficial.workers.dev",
-  "feed_version": 1797914495168,
-  "updatedAt": "2026-12-22T04:41:35.168Z",
+  "feed_version": 1797914543091,
+  "updatedAt": "2026-12-22T04:42:23.091Z",
   "sig_alg": "ES256",
   "sig_kid": "k1",
-  "sig": "MEQCIF7sg4W2o2ngg8wTeZCmLJzTU+UYhEmSIETCdtEwH5feAiBWjj278fQqo6eQ/LsoAm5V0ICCGg1tFVdL9gopoktBvA=="
+  "sig": "MEUCIG+YDTuWDoP5S/IGz62v6tSToqj0eIsA5CcmoF6/o7QFAiEAtUCDTwqhnmKrciWFzDlM4sSx+f0XpkRLvHRmtzu9zeo="
 }
